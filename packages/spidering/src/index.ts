@@ -33,6 +33,8 @@ export const domCalc = (
     for (const element of elements) {
       doElement(element);
     }
+  } else {
+    consola.log("no element");
   }
 };
 
