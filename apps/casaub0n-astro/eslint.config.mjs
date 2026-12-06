@@ -2,6 +2,9 @@ import { defineConfig } from "eslint/config";
 import base from "@casaub0n/eslint-config-astro";
 
 export default defineConfig([
+  {
+    ignores: ["**/eslint.config.mjs", "**/env.d.ts", "**/*.json"],
+  },
   ...base,
   {
     ignores: ["**/eslint.config.mjs", "**/env.d.ts"],
