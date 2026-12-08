@@ -361,8 +361,8 @@ catalogs:
       specifier: 0.0.17
       version: 0.0.17
     cf:
-      specifier: 1.0.0-rc.8
-      version: 1.0.0-rc.8
+      specifier: 1.0.0-rc.9
+      version: 1.0.0-rc.9
     class-variance-authority:
       specifier: 0.7.1
       version: 0.7.1
@@ -658,7 +658,7 @@ importers:
         version: 5.9.1(@lerna-lite/publish@5.9.1(@types/node@26.6.11)(conventional-commits-filter@6.0.1)(supports-color@10.2.2))(@types/node@26.6.11)(conventional-commits-filter@6.0.1)
       cf:
         specifier: 'catalog:'
-        version: 1.0.0-rc.8(@types/node@26.6.11)
+        version: 1.0.0-rc.9(@types/node@26.6.11)
       cspell:
         specifier: 'catalog:'
         version: 10.7.0
@@ -8883,8 +8883,8 @@ packages:
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
 
-  cf@1.0.0-rc.8:
-    resolution: {integrity: sha512-6oUUCjrWMPZrw6PCxVq6RpSCQSjkwoifwiCLiJTzoD3G4rVwdRXOphy185h3pQvlHeOLig9+hO2REZON/VCFhA==}
+  cf@1.0.0-rc.9:
+    resolution: {integrity: sha512-IyCW2ezB2h0irwhRc8KRBj/c6JSYyjgnTdVisgJwi9P8kzLMyG03u7Paft45+3cloxrjGOJeAfT/YH9N+7rMgQ==}
     engines: {node: ^22.23.0 || ^24.22.0 || ^26.12.0}
     hasBin: true
 
@@ -10498,10 +10498,12 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.7:
     resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
@@ -22616,7 +22618,7 @@ snapshots:
 
   ccount@2.0.1: {}
 
-  cf@1.0.0-rc.8(@types/node@26.6.11):
+  cf@1.0.0-rc.9(@types/node@26.6.11):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.0-rc.9
       '@cloudflare/config': 1.0.0-rc.8
