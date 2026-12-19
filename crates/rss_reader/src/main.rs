@@ -1,19 +1,20 @@
-use windows::{core::*, Foundation::Uri, Web::Syndication::SyndicationClient};
+fn main() -> windows::core::Result<()> {
+    use windows::{Foundation::Uri, Web::Syndication::SyndicationClient, core::*};
 
-fn main() -> Result<()> {
-    let uri = Uri::CreateUri(h!("https://blogs.windows.com/feed"))?;
-    let client = SyndicationClient::new()?;
+    async fn main_async() -> Result<()> {
+        let uri = Uri::CreateUri(h!("https://github.com/microsoft/windows-rs/releases.atom"))?;
+        let client = SyndicationClient::new()?;
 
-    client.SetRequestHeader(
-        h!("User-Agent"),
-        h!("Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; WOW64; Trident/6.0)"),
-    )?;
+        client.SetRequestHeader(h!("User-Agent"), h!("windows-rs RSS sample"))?;
 
-    let feed = client.RetrieveFeedAsync(&uri)?.join()?;
+        let feed = client.RetrieveFeedAsync(&uri)?.await?;
 
-    for item in feed.Items()? {
-        println!("{}", item.Title()?.Text()?);
+        for item in feed.Items()? {
+            println!("{:?}", item.Title()?.Text()?);
+        }
+
+        Ok(())
     }
 
-    Ok(())
+    futures::executor::block_on(main_async())
 }
