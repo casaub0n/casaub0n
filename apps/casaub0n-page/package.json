@@ -2,6 +2,10 @@
   "name": "@casaub0n/casaub0n-page",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "dev": "next dev",
     "rmdist": "node --import tsx scripts/rrm.ts",
